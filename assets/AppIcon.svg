@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0C0F24" flood-opacity="0.30"/>
+    </filter>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#090D24" flood-opacity="0.34"/>
+    </filter>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192446"/>
+      <stop offset="52%" stop-color="#212554"/>
+      <stop offset="100%" stop-color="#2E1E54"/>
+    </linearGradient>
+    <radialGradient id="blueBloom" cx="24%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#212554" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orchidBloom" cx="78%" cy="78%" r="58%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2E1E54" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="36%" stop-color="#60A5FA"/>
+      <stop offset="72%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <clipPath id="squircleClip">
+      <rect x="100" y="100" width="824" height="824" rx="185.4" ry="185.4"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#dropShadow)">
+    <rect x="100" y="100" width="824" height="824" rx="185.4" ry="185.4" fill="url(#bgGrad)"/>
+  </g>
+
+  <g clip-path="url(#squircleClip)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#blueBloom)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#orchidBloom)"/>
+
+    <!-- Floating frosted glass bar panel -->
+    <g filter="url(#cardShadow)">
+      <rect x="266" y="246" width="492" height="532" rx="112" ry="112" fill="url(#cardGrad)"/>
+    </g>
+    <rect x="267.5" y="247.5" width="489" height="529" rx="110.5" ry="110.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3"/>
+
+    <!-- Sculpted 4-point Gemini star -->
+    <path d="M 512 344 C 522 446, 578 502, 680 512 C 578 522, 522 578, 512 680 C 502 578, 446 522, 344 512 C 446 502, 502 446, 512 344 Z" fill="url(#sparkGrad)"/>
+
+    <!-- Companion upper-right mini spark -->
+    <path d="M 654 344 C 657 374, 673 390, 703 393 C 673 396, 657 412, 654 442 C 651 412, 635 396, 605 393 C 635 390, 651 374, 654 344 Z" fill="#FFFFFF" fill-opacity="0.88"/>
+  </g>
+
+  <rect x="101.5" y="101.5" width="821" height="821" rx="184" ry="184" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3"/>
+</svg>
